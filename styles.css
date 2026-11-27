@@ -132,6 +132,21 @@ section {
     color: #555;
 }
 
+.profile .profile-affiliation {
+    font-size: 1em;
+    line-height: 1.6;
+    margin: 22px auto 16px;
+}
+
+.profile .profile-links {
+    font-size: 0.95em;
+    margin-top: 10px;
+}
+
+.profile-links a {
+    color: #005a8d;
+}
+
 .thumbnail {
     width: 100px;
     height: auto;
