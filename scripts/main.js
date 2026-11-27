@@ -122,6 +122,22 @@ function renderNews(items) {
       description.textContent = item.headline;
     }
 
+    if (Array.isArray(item.relatedLinks) && item.relatedLinks.length > 0) {
+      description.append(' [');
+      item.relatedLinks.forEach((relatedLink, index) => {
+        if (index > 0) {
+          description.append(' · ');
+        }
+        const link = document.createElement('a');
+        link.href = relatedLink.url;
+        link.textContent = relatedLink.label;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        description.appendChild(link);
+      });
+      description.append(']');
+    }
+
     li.append(time, description);
     list.appendChild(li);
   });

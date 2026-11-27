@@ -1,5 +1,22 @@
 [
   {
+    "dateISO": "2026-11-27",
+    "dateLabel": "Nov 2026",
+    "headline": "The underwater event profiler: An event-based vision sensor approach for quantifying marine-snow size distributions",
+    "url": "https://doi.org/10.1002/lom3.70105",
+    "details": "was published in Limnology and Oceanography: Methods.",
+    "relatedLinks": [
+      {
+        "label": "JAMSTEC press release",
+        "url": "https://www.jamstec.go.jp/j/about/press_release/20261127/"
+      },
+      {
+        "label": "Sony CSL news",
+        "url": "https://www.sonycsl.co.jp/news-articles/2026/11/27/27241/"
+      }
+    ]
+  },
+  {
     "dateISO": "2025-04",
     "dateLabel": "Apr 2025",
     "headline": "I moved to the Underwater Biological Sound Analysis Group at JAMSTEC.",
